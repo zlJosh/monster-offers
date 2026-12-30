@@ -1,0 +1,20 @@
+{
+  "offers": [
+    {
+      "store": "Netto",
+      "price_cents": 77,
+      "deposit_cents": 25,
+      "valid_from": "2026-12-28",
+      "valid_to": "2027-01-02",
+      "note": "ab 6 Dosen, ab 4 Dosen 0,88 Euro"
+    },
+    {
+      "store": "Penny",
+      "price_cents": 88,
+      "deposit_cents": 25,
+      "valid_from": "2026-12-28",
+      "valid_to": "2027-01-02",
+      "note": "mit App"
+    }
+  ]
+}
