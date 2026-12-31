@@ -6,7 +6,17 @@
       "deposit_cents": 25,
       "valid_from": "2026-12-28",
       "valid_to": "2027-01-02",
-      "note": "ab 6 Dosen, ab 4 Dosen 0,88 Euro"
+      "note": "ab 6 Dosen, ab 4 Dosen 0,88 Euro, verschiedene Sorten, Ultra White nicht bestätigt",
+      "url": "https://www.mydealz.de/deals/netto-monster-energy-05l-von-099eur-bis-077eur-je-nach-abnahmemenge-2900314"
+    },
+    {
+      "store": "ALDI Nord",
+      "price_cents": 80,
+      "deposit_cents": 25,
+      "valid_from": "2026-12-29",
+      "valid_to": "2026-12-31",
+      "note": "Zehnerpack 7,99 Euro, verschiedene Sorten, Ultra White nicht bestätigt",
+      "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
     },
     {
       "store": "Penny",
@@ -14,7 +24,8 @@
       "deposit_cents": 25,
       "valid_from": "2026-12-28",
       "valid_to": "2027-01-02",
-      "note": "mit App"
+      "note": "mit App, verschiedene Sorten, Ultra White nicht bestätigt",
+      "url": "https://www.mydealz.de/deals/penny-monster-energy-05-l-versch-sorten-fur-088-eur-mit-app-099-eur-ohne-app-statt-159-eur-uvp-zzgl-025-eur-pfand-2901553"
     }
   ]
 }
